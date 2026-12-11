@@ -124,6 +124,30 @@ export const workItems: WorkItem[] = [
     category: "REELS",
     url: "https://www.instagram.com/reel/DdolYwnNHqQ/",
   },
+  {
+    id: "yt-short-8",
+    title: "YouTube Short 08",
+    platform: "YouTube",
+    type: "Short-form video",
+    category: "SHORTS",
+    url: "https://youtube.com/shorts/rTmgwJac0E0",
+  },
+  {
+    id: "yt-short-9",
+    title: "YouTube Short 09",
+    platform: "YouTube",
+    type: "Short-form video",
+    category: "SHORTS",
+    url: "https://youtube.com/shorts/tjiqH4bOQ-M",
+  },
+  {
+    id: "yt-video-2",
+    title: "YouTube Video 02",
+    platform: "YouTube",
+    type: "Long-form / cinematic edit",
+    category: "YOUTUBE",
+    url: "https://youtu.be/0OMQ-R_Ybz8",
+  },
 ];
 
 export const workFilters: ("ALL" | WorkCategory)[] = [
@@ -222,3 +246,10 @@ export const workStyle = [
 ];
 
 export const socialLinks: { label: string; href: string }[] = [];
+
+export const siteCredit = {
+  editor: "@tara_devi_ramjipura",
+  editorUrl: "https://instagram.com/tara_devi_ramjipura",
+  agency: "entospark.com",
+  agencyUrl: "https://entospark.com",
+};
