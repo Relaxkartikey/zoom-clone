@@ -1,4 +1,4 @@
-import { profile, siteCredit } from "@/data/portfolio";
+import { profile } from "@/data/portfolio";
 
 export function Footer() {
   return (
@@ -12,26 +12,6 @@ export function Footer() {
         <p className="font-sans text-xs text-ink/40">© 2026 {profile.name}</p>
         <p className="mt-2 font-hand text-xl text-ink/60">
           thanks for scrolling this far. talk soon ✨
-        </p>
-        <p className="mt-4 font-sans text-xs text-ink/40">
-          Page edited by{" "}
-          <a
-            href={siteCredit.editorUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-semibold text-ink/60 hover:text-ink"
-          >
-            {siteCredit.editor}
-          </a>{" "}
-          under{" "}
-          <a
-            href={siteCredit.agencyUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-semibold text-ink/60 hover:text-ink"
-          >
-            {siteCredit.agency}
-          </a>
         </p>
       </div>
     </footer>

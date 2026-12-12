@@ -6,7 +6,7 @@ const rotations = ["-3deg", "2deg", "-1deg", "3deg"];
 
 export function Experience() {
   return (
-    <section id="experience" className="px-4 py-24">
+    <section id="industries" className="px-4 py-24">
       <div className="mx-auto max-w-5xl">
         <Reveal>
           <SectionHeading eyebrow="who I've worked with" title="Industries" />

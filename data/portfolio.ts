@@ -30,6 +30,8 @@ export const coreSkills = [
   "Cinematography",
   "Content Planning",
   "Visual Storytelling",
+  "Digital Marketing",
+  "AI-Generated Video Shoots & Editing",
 ];
 
 export type WorkCategory = "REELS" | "SHORTS" | "YOUTUBE" | "CINEMATIC" | "SOCIAL";
@@ -225,7 +227,16 @@ export const services = [
 export const industries = ["Finance", "Real Estate", "Personal Brands", "Startups"];
 
 export const tools = {
-  creative: ["Adobe Premiere Pro", "CapCut", "Adobe After Effects — Beginner", "Canva"],
+  creative: [
+    "Adobe Premiere Pro",
+    "Adobe Photoshop",
+    "Adobe Lightroom",
+    "Adobe After Effects",
+    "DaVinci Resolve",
+    "Figma",
+    "CapCut",
+    "Canva",
+  ],
   productivity: ["Google Drive", "Google Sheets", "LinkedIn Analytics"],
 };
 
@@ -247,9 +258,78 @@ export const workStyle = [
 
 export const socialLinks: { label: string; href: string }[] = [];
 
-export const siteCredit = {
-  editor: "@tara_devi_ramjipura",
-  editorUrl: "https://instagram.com/tara_devi_ramjipura",
-  agency: "entospark.com",
-  agencyUrl: "https://entospark.com",
+export type WorkExperienceItem = {
+  role: string;
+  company: string;
+  dates: string;
+  bullets: string[];
 };
+
+export const workExperience: WorkExperienceItem[] = [
+  {
+    role: "Video Editor (Contract)",
+    company: "Entospark Technologies",
+    dates: "Sep 2026 – Present",
+    bullets: [
+      "Handling video editing for Entospark's social and paid creative campaigns.",
+    ],
+  },
+  {
+    role: "Product Creative Intern",
+    company: "Entospark Technologies",
+    dates: "Technical GEN9 Internship, 2026",
+    bullets: [
+      "Worked across graphic design, content creation, and branding for Entospark's creative output.",
+      "Applied Adobe Creative Suite and visual storytelling to product and brand content.",
+    ],
+  },
+  {
+    role: "UX & Frontend Intern",
+    company: "Provis Technologies",
+    dates: "45-Day Internship",
+    bullets: [
+      "Completed a 45-day internship focused on UX and frontend development.",
+      "Developed web interfaces and mini projects.",
+    ],
+  },
+  {
+    role: "Video Editing",
+    company: "Freelance / Personal Experience",
+    dates: "~2 Years",
+    bullets: ["Around 2 years of practical video editing experience across freelance and personal projects."],
+  },
+];
+
+export type CaseStudyItem = {
+  client: string;
+  platform: string;
+  description: string;
+  metric: string;
+};
+
+export const caseStudies: CaseStudyItem[] = [
+  {
+    client: "@tara_devi_ramjipura",
+    platform: "Instagram",
+    description: "Handled social campaign editing for this Instagram account at Entospark.",
+    metric: "160k+ overall views",
+  },
+  {
+    client: "@cashmuni",
+    platform: "Instagram",
+    description: "Handled video edits for this account at Entospark.",
+    metric: "50k+ views",
+  },
+  {
+    client: "Entospark Paid Creatives",
+    platform: "Meta Ads",
+    description: "Produced paid creative edits for Entospark's marketing campaigns.",
+    metric: "Ongoing",
+  },
+  {
+    client: "Construction Industry Client",
+    platform: "Social / Web",
+    description: "Delivered construction-industry edits and design work.",
+    metric: "Delivered",
+  },
+];
